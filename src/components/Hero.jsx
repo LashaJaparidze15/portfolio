@@ -40,7 +40,7 @@ export default function Hero() {
           </div>
            <div className="hero-visual">
             <div className="avatar-image">
-              <img src="/profile.jpg" alt="Lasha Japaridze" />
+              <img src={`${import.meta.env.BASE_URL}profile.jpg`} alt="Lasha Japaridze" />
             </div>
           </div>
         </div>
