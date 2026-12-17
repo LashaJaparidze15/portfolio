@@ -26,7 +26,7 @@ export default function About() {
                 <ul>
                   <li>Software Developer (Freelance, remote) - activ.ie (Feb 2026-Present)</li>
                   <li>Supervisor - Eddie Rocket's (Sep 2026-Present)</li>
-                  <li>Warehouse Operative - Batchelor's (May 2024-Feb 2026)</li>
+                  <li>Warehouse Operative - Team Obair, Dublin (May 2024-Feb 2026)</li>
                 </ul>
               </div>
             </div>
