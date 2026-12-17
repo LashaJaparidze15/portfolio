@@ -8,25 +8,25 @@ export default function About() {
           <div className="about-text">
             <h2>About Me</h2>
             <p>
-              I'm a third-year Software Development student at SETU Carlow with a passion for and hands-on experience in both front-end and back-end technologies, I love solving complex problems and creating elegant solutions.
+              I'm a final-year Software Development student at SETU Carlow, graduating in 2027. Alongside my degree I work remotely as a freelance developer for activ.ie, where I look after the Strapi backend, three React dashboards and the React Native app, working directly with the CEO.
             </p>
             <p>
-              Beyond coding, I've earned recognition for academic excellence including being a national essay writing competition winner 
-              and a national intellectual games champion. I'm also an active member of the Jiu-Jitsu club at my university.
+              Outside of code, I'm a national essay writing competition winner, a national intellectual games champion
+              and a member of the university Jiu-Jitsu club.
             </p>
 
             <div className="about-highlights">
               <div className="highlight-item">
                 <h4>Education</h4>
-                <p>SETU Carlow - B.Sc Software Development (2023-Present)</p>
-                <p className="small">First Class Honours - 72.83%</p>
+                <p>SETU Carlow, BSc (Hons) Software Development (2023-2027)</p>
+                <p className="small">Year 3: 75% | Year 2: 74%</p>
               </div>
               <div className="highlight-item">
                 <h4>Experience</h4>
                 <ul>
-                  <li>Software Developer (Intern &rarr; Full-time) - activ.ie (Feb 2026-Present)</li>
+                  <li>Software Developer (Freelance, remote) - activ.ie (Feb 2026-Present)</li>
+                  <li>Supervisor - Eddie Rocket's (Current)</li>
                   <li>Warehouse Operative - Batchelor's (May 2024-Feb 2026)</li>
-                  <li>Bar Runner - PMKOR, Phoenix Park festivals (Summer 2025)</li>
                 </ul>
               </div>
             </div>
@@ -43,11 +43,11 @@ export default function About() {
 
           <div className="about-stats">
             <div className="stat-box">
-              <h3>6+</h3>
-              <p>Projects Completed</p>
+              <h3>75%</h3>
+              <p>Third Year Result</p>
             </div>
             <div className="stat-box">
-              <h3>6</h3>
+              <h3>7</h3>
               <p>Programming Languages</p>
             </div>
             <div className="stat-box">
@@ -55,8 +55,8 @@ export default function About() {
               <p>Languages Spoken</p>
             </div>
             <div className="stat-box">
-              <h3>2+</h3>
-              <p>Years of Experience</p>
+              <h3>6</h3>
+              <p>Health Platforms Integrated</p>
             </div>
           </div>
         </div>

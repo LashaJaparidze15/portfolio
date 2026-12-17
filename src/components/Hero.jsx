@@ -10,13 +10,13 @@ export default function Hero() {
               Hi, I'm <span className="highlight">Lasha Japaridze</span>
             </h1>
             <p className="hero-subtitle">
-              Full-Stack Developer | Software Development Student
+              Software Developer | Backend & Full-Stack
             </p>
             <p className="hero-description">
-              Building scalable web applications with modern technologies. 
-              Developing clean and reliable Software. Experienced in React, 
-              Node.js, Python, Java, and more. Currently a 3rd year student 
-              at SETU Carlow.
+              Final-year Software Development student at SETU Carlow and sole
+              developer on a live health and wellness platform, working remotely
+              on its backend, web dashboards and mobile app. Looking for a
+              graduate role for 2027, in Ireland or remote.
             </p>
             <div className="hero-cta">
               <a href="#projects" className="cta-button primary">

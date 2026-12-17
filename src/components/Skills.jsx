@@ -1,10 +1,10 @@
 import './Skills.css'
 
 const skillsData = {
-  frontend: ['React', 'JavaScript', 'HTML/CSS', 'Vue.js', 'Tailwind CSS'],
-  backend: ['Node.js', 'Python', 'PHP', 'FastAPI', 'Express.js'],
-  databases: ['MongoDB', 'MySQL', 'SQLite', 'SQL'],
-  other: ['Git', 'Java', 'Assembly', 'Docker', 'Linux', 'C++']
+  languages: ['Java', 'Python', 'JavaScript', 'TypeScript', 'SQL', 'PHP', 'C'],
+  backend: ['Node.js', 'Spring Boot', 'Strapi', 'Express', 'Fastify', 'FastAPI', 'REST APIs, OAuth, JWT'],
+  frontend: ['React', 'React Native', 'Next.js', 'Tailwind CSS'],
+  'data & tools': ['PostgreSQL', 'MySQL', 'MongoDB', 'Supabase', 'Git & GitHub Actions', 'Docker', 'Heroku, AWS S3']
 }
 
 export default function Skills() {
@@ -13,7 +13,7 @@ export default function Skills() {
       <div className="container">
         <div className="section-header">
           <h2>Skills & Technologies</h2>
-          <p>Technologies I work with and expertise I've developed</p>
+          <p>What I use day to day, at work and in my own projects</p>
         </div>
 
         <div className="skills-grid">
@@ -33,7 +33,7 @@ export default function Skills() {
         </div>
 
         <div className="languages">
-          <h3>Languages</h3>
+          <h3>Spoken Languages</h3>
           <div className="language-list">
             <div className="language-item">
               <span className="language-name">Georgian</span>
@@ -41,11 +41,11 @@ export default function Skills() {
             </div>
             <div className="language-item">
               <span className="language-name">English</span>
-              <span className="language-level">C2 - Fluent</span>
+              <span className="language-level">Fluent</span>
             </div>
             <div className="language-item">
               <span className="language-name">Russian</span>
-              <span className="language-level">B2 - Intermediate</span>
+              <span className="language-level">Fluent</span>
             </div>
           </div>
         </div>

@@ -2,71 +2,61 @@ import './Projects.css'
 
 const projectsData = [
   {
-    id: 7,
-    title: 'Open Source — Fastify',
-    description: 'Contributed a fix to @fastify/http-proxy, merged into main by Fastify\'s lead maintainer. Stopped proxied requests from crashing on invalid HTTP header characters (control chars / code points > 0xFF) by adding header-sanitization utilities that handle both string and array values like set-cookie, with unit tests. Now shipping in the published package.',
-    tags: ['Open Source', 'Node.js', 'Fastify', 'Merged PR'],
-    link: 'https://github.com/fastify/fastify-http-proxy/pull/472',
-    featured: true,
-    color: '#e91e63'
-  },
-  {
-    id: 6,
-    title: 'bizfinder.ie',
-    description: 'National Irish business directory & analytics platform — 46,000+ businesses across all 26 counties. Full stack: Next.js (SSR/SEO), an Expo mobile app, a Fastify API, and Python scrapers on Supabase (PostGIS + pgvector), with Stripe billing, semantic "similar business" search, and first-party reviews.',
-    tags: ['Next.js', 'TypeScript', 'Fastify', 'Supabase', 'PostgreSQL', 'Stripe'],
-    link: 'https://github.com/LashaJaparidze15/bizfinder-ie',
-    website: 'https://bizfinder-ie-web.vercel.app',
-    featured: true,
-    color: '#10b981'
-  },
-  {
-    id: 1,
-    title: 'DevConnect',
-    description: 'Full-stack developer networking platform with real-time chat, user profiles, and direct messaging. Built with React, Node.js, MongoDB, and Socket.io for seamless real-time communication.',
-    tags: ['React', 'Node.js', 'MongoDB', 'Socket.io', 'Express'],
-    link: 'https://github.com/LashaJaparidze15/devconnect',
-    featured: true,
-    website: 'https://devconnect-ashen.vercel.app/',
+    id: 'summitcast',
+    title: 'SummitCast',
+    description: 'My final-year project. Takes a hiking route and a start time, works out when you will reach each point, and flags unsafe sections using the Met Éireann forecast for that place and time. Every warning shows the rule behind it. 37 automated tests.',
+    tags: ['Java 21', 'Spring Boot', 'React', 'Leaflet', 'JUnit 5'],
+    link: 'https://github.com/LashaJaparidze15/summitcast',
     color: '#667eea'
   },
   {
-    id: 2,
-    title: 'Buddy - Smart Daily Planner',
-    description: 'Intelligent task management application with integrated weather, news, and stock market data. Features activity tracking and API integrations with a Python/FastAPI backend.',
-    tags: ['React', 'Python', 'FastAPI', 'Task Management', 'API'],
-    link: 'https://github.com/LashaJaparidze15/Buddy',
-    website: 'https://buddy-lime.vercel.app/',
-    featured: true,
-    color: '#764ba2'
-  },
-  {
-    id: 3,
-    title: 'Car Rental Management',
-    description: 'Comprehensive car rental system with customer management, inventory tracking, and booking system. Built with PHP, MySQL, and modern web technologies.',
-    tags: ['PHP', 'MySQL', 'Database', 'Web Development'],
-    link: 'https://github.com/LashaJaparidze15/car-rental-company',
-    featured: false,
-    color: '#f093fb'
-  },
-  {
-    id: 4,
-    title: 'Purchase Manager',
-    description: 'Java-based order and inventory management system with vendor management. Features database integration and a user-friendly GUI built with Swing.',
-    tags: ['Java', 'MySQL', 'Swing', 'Database'],
-    link: 'https://github.com/LashaJaparidze15/purchase-manager',
-    featured: false,
+    id: 'dublin-bikes',
+    title: 'Dublin Bikes Predictor',
+    description: 'Predicts how many bikes each station will have up to an hour ahead. Trained on 18 months of station and weather data, it beats the "nothing changes" baseline by 13% at 60 minutes. Live predictions are logged and checked against what happened.',
+    tags: ['Python', 'LightGBM', 'FastAPI', 'PostgreSQL', 'Streamlit'],
+    link: 'https://github.com/LashaJaparidze15/dublin-bikes-predictor',
+    website: 'https://dublin-bikes-predictor-xemaugbi5xtyxcss4hkhzs.streamlit.app/',
     color: '#4facfe'
   },
   {
-    id: 5,
-    title: 'Surviving the Jungle',
-    description: 'Text-based adventure game written in 68000 Assembly language. Demonstrates low-level programming and game logic implementation.',
-    tags: ['Assembly', 'Game Dev', '68000'],
-    link: 'https://github.com/LashaJaparidze15/surviving-the-jungle',
-    featured: false,
-    color: '#43e97b'
+    id: 'endzela',
+    title: 'Endzela',
+    description: 'A hub that lets AI coding agents on different machines build one project together, with a shared task board, file locking, reviewed API contracts and a live room where people can follow and step in. Built with one collaborator.',
+    tags: ['TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'MCP'],
+    website: 'https://hub-production-6e86.up.railway.app',
+    color: '#764ba2'
+  },
+  {
+    id: 'fastify',
+    title: 'Open Source: Fastify',
+    description: 'Fixed a bug in @fastify/http-proxy where invalid characters in an upstream response header crashed the whole proxied request. Merged by Fastify\'s lead maintainer and shipping in the published package.',
+    tags: ['Open Source', 'Node.js', 'Fastify', 'Merged PR'],
+    link: 'https://github.com/fastify/fastify-http-proxy/pull/472',
+    color: '#e91e63'
+  },
+  {
+    id: 'bizfinder',
+    title: 'bizfinder.ie',
+    description: 'Irish business directory covering 46,000+ businesses in all 26 counties. A scraping pipeline merges duplicate records across sources, behind a server-rendered website, a mobile app and an API.',
+    tags: ['Next.js', 'TypeScript', 'Fastify', 'Expo', 'Supabase', 'Stripe'],
+    link: 'https://github.com/LashaJaparidze15/bizfinder-ie',
+    color: '#10b981'
+  },
+  {
+    id: 'devconnect',
+    title: 'DevConnect',
+    description: 'Developer networking platform with user profiles, direct messages and real-time chat over WebSockets.',
+    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.io'],
+    link: 'https://github.com/LashaJaparidze15/devconnect',
+    color: '#f093fb'
   }
+]
+
+const earlierProjects = [
+  { title: 'Buddy', detail: 'daily planner, React and FastAPI', link: 'https://github.com/LashaJaparidze15/Buddy' },
+  { title: 'Car Rental System', detail: 'PHP and MySQL', link: 'https://github.com/LashaJaparidze15/car-rental-company' },
+  { title: 'Purchase Manager', detail: 'Java and Swing', link: 'https://github.com/LashaJaparidze15/purchase-manager' },
+  { title: 'Surviving the Jungle', detail: 'game in 68000 assembly', link: 'https://github.com/LashaJaparidze15/surviving-the-jungle' }
 ]
 
 export default function Projects() {
@@ -75,12 +65,12 @@ export default function Projects() {
       <div className="container">
         <div className="section-header">
           <h2>Featured Projects</h2>
-          <p>Showcasing my best work in web development and software engineering</p>
+          <p>What I am working on now, plus the best of what came before</p>
         </div>
 
         <div className="projects-grid">
           {projectsData.map((project) => (
-            <div key={project.id} className={`project-card ${project.featured ? 'featured' : ''}`}>
+            <div key={project.id} className="project-card">
               <div className="project-header" style={{ borderTopColor: project.color }}>
                 <h3>{project.title}</h3>
               </div>
@@ -92,19 +82,30 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
-<div className="project-links">
-              <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-link">
-                              View on GitHub →
-              </a>
-  {project.website && (
-                  <a href={project.website} target="_blank" rel="noopener noreferrer" className="project-link">
-                                    View Website →
+              <div className="project-links">
+                {project.link && (
+                  <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-link">
+                    View on GitHub →
                   </a>
-              )}
-</div>
+                )}
+                {project.website && (
+                  <a href={project.website} target="_blank" rel="noopener noreferrer" className="project-link">
+                    View Live →
+                  </a>
+                )}
+              </div>
             </div>
           ))}
         </div>
+
+        <p className="earlier-projects">
+          <strong>Earlier projects:</strong>
+          {earlierProjects.map((project) => (
+            <span key={project.title}>
+              <a href={project.link} target="_blank" rel="noopener noreferrer">{project.title}</a> ({project.detail})
+            </span>
+          ))}
+        </p>
       </div>
     </section>
   )

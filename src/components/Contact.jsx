@@ -8,8 +8,6 @@ export default function Contact() {
     message: ''
   })
 
-  const [submitted, setSubmitted] = useState(false)
-
   const handleChange = (e) => {
     const { name, value } = e.target
     setFormData(prev => ({
@@ -18,17 +16,12 @@ export default function Contact() {
     }))
   }
 
+  // No backend: open the visitor's email app with the message filled in
   const handleSubmit = (e) => {
     e.preventDefault()
-    // You can integrate with EmailJS, Formspree, or your own backend here
-    console.log('Form data:', formData)
-    setSubmitted(true)
-    
-    // Reset form after 2 seconds
-    setTimeout(() => {
-      setFormData({ name: '', email: '', message: '' })
-      setSubmitted(false)
-    }, 2000)
+    const subject = encodeURIComponent(`Portfolio message from ${formData.name}`)
+    const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`)
+    window.location.href = `mailto:lashajapara68@gmail.com?subject=${subject}&body=${body}`
   }
 
   return (
@@ -36,7 +29,7 @@ export default function Contact() {
       <div className="container">
         <div className="section-header">
           <h2>Get In Touch</h2>
-          <p>Let's talk</p>
+          <p>Open to graduate roles for 2027, in Ireland or remote</p>
         </div>
 
         <div className="contact-content">
@@ -103,7 +96,7 @@ export default function Contact() {
             </div>
 
             <button type="submit" className="submit-btn">
-              {submitted ? '✓ Message Sent!' : 'Send Message'}
+              Open in Email App
             </button>
           </form>
         </div>
