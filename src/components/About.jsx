@@ -25,7 +25,7 @@ export default function About() {
                 <h4>Experience</h4>
                 <ul>
                   <li>Software Developer (Freelance, remote) - activ.ie (Feb 2026-Present)</li>
-                  <li>Supervisor - Eddie Rocket's (Current)</li>
+                  <li>Supervisor - Eddie Rocket's (Sep 2026-Present)</li>
                   <li>Warehouse Operative - Batchelor's (May 2024-Feb 2026)</li>
                 </ul>
               </div>

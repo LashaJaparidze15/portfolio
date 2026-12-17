@@ -45,7 +45,7 @@ export default function Skills() {
             </div>
             <div className="language-item">
               <span className="language-name">Russian</span>
-              <span className="language-level">Fluent</span>
+              <span className="language-level">B2 - Upper Intermediate</span>
             </div>
           </div>
         </div>
