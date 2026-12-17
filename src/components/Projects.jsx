@@ -37,7 +37,7 @@ const projectsData = [
   {
     id: 'bizfinder',
     title: 'bizfinder.ie',
-    description: 'Irish business directory covering 46,000+ businesses in all 26 counties. A scraping pipeline merges duplicate records across sources, behind a server-rendered website, a mobile app and an API.',
+    description: 'Irish business directory covering 46,000+ businesses in all 26 counties. A scraping pipeline merges duplicate records across sources, behind a server-rendered website, a mobile app and an API. Built with one other developer.',
     tags: ['Next.js', 'TypeScript', 'Fastify', 'Expo', 'Supabase', 'Stripe'],
     link: 'https://github.com/LashaJaparidze15/bizfinder-ie',
     color: '#10b981'
